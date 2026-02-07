@@ -1,0 +1,7 @@
+{
+  "name": "ryakki-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ]
+}
